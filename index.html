@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Lease Exit &amp; Mutual Release Guide — Jessica Marsh (Apt. 1711-09)</title>
+  <style>
+    :root {
+      --bg: #f6f5f1;
+      --surface: #ffffff;
+      --surface-soft: #f0eee8;
+      --ink: #161b26;
+      --ink-muted: #525b6c;
+      --navy: #16243d;
+      --navy-hover: #213457;
+      --accent: #b45309;
+      --accent-soft: #fef3c7;
+      --green: #166534;
+      --green-soft: #dcfce7;
+      --red: #991b1b;
+      --red-soft: #fee2e2;
+      --border: #e2dfd7;
+      --radius: 12px;
+      --shadow: 0 2px 10px rgba(22, 27, 38, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header */
+    .hero {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 28px 20px 24px;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .hero-inner {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fde68a;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: clamp(22px, 4vw, 30px);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 15px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .meta-strip strong {
+      color: #ffffff;
+    }
+
+    /* Sticky Nav */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(246, 245, 241, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      max-width: 880px;
+      margin: 0 auto;
+      display: flex;
+      gap: 6px;
+      padding: 10px 16px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .nav a:hover {
+      background: var(--surface-soft);
+      color: var(--navy);
+    }
+
+    /* Main Layout */
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 68px;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 19px;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    .card-sub {
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Progress Bar */
+    .progress-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 8px;
+      background: var(--surface-soft);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--green);
+      transition: width 0.25s ease;
+    }
+
+    .progress-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      min-width: 78px;
+      text-align: right;
+    }
+
+    /* Checklist */
+    .checklist {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #fcfcfa;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .check-item:hover {
+      border-color: #c9c3b5;
+    }
+
+    .check-item.done {
+      background: var(--green-soft);
+      border-color: #bbf7d0;
+    }
+
+    .check-item.done .check-title {
+      text-decoration: line-through;
+      color: var(--green);
+    }
+
+    .check-item input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      margin-top: 2px;
+      accent-color: var(--green);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .check-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 2px 7px;
+      border-radius: 5px;
+      margin-bottom: 4px;
+    }
+
+    .tag-today { background: var(--accent-soft); color: #92400e; }
+    .tag-moveout { background: #dbeafe; color: #1e40af; }
+    .tag-after { background: #ede9fe; color: #5b21b6; }
+
+    .check-title {
+      font-weight: 600;
+      font-size: 15px;
+      display: block;
+    }
+
+    .check-desc {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+      display: block;
+    }
+
+    /* Form Controls for Letter */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      padding: 16px;
+      background: var(--surface-soft);
+      border-radius: 10px;
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+
+    .field input {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid #d1cdc2;
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: inherit;
+      background: #ffffff;
+      color: var(--ink);
+    }
+
+    .field input:focus {
+      outline: 2px solid var(--navy);
+      border-color: var(--navy);
+    }
+
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      font-size: 14px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.05s, border-color 0.15s;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-hover);
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--navy);
+      border-color: #cbd5e1;
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-soft);
+    }
+
+    .btn-sm {
+      padding: 6px 11px;
+      font-size: 12.5px;
+    }
+
+    /* Letter Paper Preview */
+    .letter-paper {
+      background: #ffffff;
+      border: 1px solid #d6d3ca;
+      border-radius: 8px;
+      padding: 32px 34px;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: #111111;
+      white-space: pre-wrap;
+      word-break: break-word;
+      box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.03);
+    }
+
+    @media (max-width: 600px) {
+      .letter-paper {
+        padding: 20px 16px;
+        font-size: 13.5px;
+      }
+      .card {
+        padding: 18px 15px;
+      }
+    }
+
+    /* Delivery Address Cards */
+    .addr-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .addr-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      background: #fcfcfa;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .addr-box h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: var(--navy);
+    }
+
+    .addr-text {
+      font-size: 14px;
+      color: var(--ink);
+      white-space: pre-line;
+      margin: 0;
+    }
+
+    .addr-note {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin: 6px 0 0;
+    }
+
+    /* Callouts & Leverage Grid */
+    .callout {
+      padding: 14px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      margin-top: 12px;
+    }
+
+    .callout-warn {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      color: #78350f;
+    }
+
+    .callout-info {
+      background: #eff6ff;
+      border-left: 4px solid #2563eb;
+      color: #1e3a8a;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .do-box, .dont-box {
+      border-radius: 10px;
+      padding: 16px;
+      font-size: 14px;
+    }
+
+    .do-box {
+      background: var(--green-soft);
+      border: 1px solid #bbf7d0;
+    }
+
+    .do-box h3 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      color: var(--green);
+    }
+
+    .dont-box {
+      background: var(--red-soft);
+      border: 1px solid #fecaca;
+    }
+
+    .dont-box h3 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      color: var(--red);
+    }
+
+    .do-box ul, .dont-box ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .do-box li, .dont-box li {
+      margin-bottom: 6px;
+    }
+
+    /* Accordion / Details */
+    details {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 15px;
+      background: #fcfcfa;
+      margin-bottom: 10px;
+    }
+
+    details:last-child {
+      margin-bottom: 0;
+    }
+
+    summary {
+      font-weight: 600;
+      font-size: 14.5px;
+      color: var(--navy);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin: 10px 0 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy);
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 100;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    footer {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0 16px 40px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+
+    /* Print Styles: ONLY print the clean formal letter */
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .hero,
+      .nav-wrap,
+      #checklist-card,
+      #delivery-card,
+      #leverage-card,
+      #office-card,
+      .letter-controls,
+      .card-header,
+      footer,
+      .toast {
+        display: none !important;
+      }
+      main {
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+      }
+      #letter-card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        margin: 0;
+      }
+      .letter-paper {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        font-size: 11pt;
+        line-height: 1.45;
+      }
+      @page {
+        size: letter;
+        margin: 0.75in;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="badge">Michigan Lease Exit Action Plan</span>
+      <h1>Jessica Marsh — Griffin Estates Exit Guide</h1>
+      <p>Everything needed to move out by December 31, 2026 and fight the $2,200 early-termination fee.</p>
+      <div class="meta-strip">
+        <span><strong>Unit:</strong> Apt. 1711-09 (1721 Bond St, Niles, MI)</span>
+        <span><strong>Target Move-Out:</strong> Dec 31, 2026</span>
+        <span><strong>Deposit:</strong> $299.00</span>
+        <span><strong>Fee to Avoid:</strong> $2,200.00</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-wrap" aria-label="Page sections">
+    <div class="nav">
+      <a href="#checklist-card">1. Checklist</a>
+      <a href="#letter-card">2. Customize &amp; Print Letter</a>
+      <a href="#delivery-card">3. Where to Send</a>
+      <a href="#office-card">4. Do's &amp; Don'ts</a>
+      <a href="#leverage-card">5. Legal Leverage &amp; Help</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- 1. CHECKLIST -->
+    <section class="card" id="checklist-card">
+      <div class="card-header">
+        <div>
+          <h2>1. Step-by-Step Checklist</h2>
+          <p class="card-sub">Tap each item as you complete it — your progress saves automatically on this device.</p>
+        </div>
+      </div>
+
+      <div class="progress-row">
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="progress-label" id="progressLabel">0 / 7 done</div>
+      </div>
+
+      <ul class="checklist" id="checklist">
+        <li class="check-item" data-id="step1">
+          <input type="checkbox" id="cb-step1" />
+          <label for="cb-step1">
+            <span class="check-tag tag-today">Today — Dec 22</span>
+            <span class="check-title">Film the bathroom walls after running the hot shower</span>
+            <span class="check-desc">Run hot water 5–10 minutes, then take a clear video and close-up photos of the yellow/brown nicotine &amp; tar residue dripping down the walls (plus any other stained walls).</span>
+          </label>
+        </li>
+        <li class="check-item" data-id="step2">
+          <input type="checkbox" id="cb-step2" />
+          <label for="cb-step2">
+            <span class="check-tag tag-today">Today — Dec 22</span>
+            <span class="check-title">Fill in your info below, print 2 copies, and sign both</span>
+            <span class="check-desc">Enter your forwarding address, phone, and email in Section 2, then tap <strong>Print / Save PDF</strong>. Sign both printed copies in ink.</span>
+          </label>
+        </li>
+        <li class="check-item" data-id="step3">
+          <input type="checkbox" id="cb-step3" />
+          <label for="cb-step3">
+            <span class="check-tag tag-today">Today — Dec 22</span>
+            <span class="check-title">Hand-deliver Copy #1 to the Griffin Estates Leasing Office</span>
+            <span class="check-desc">Ask staff to write "Received," the date, and their signature on a second copy for your records (or record a quick timestamped video of handing it over).</span>
+          </label>
+        </li>
+        <li class="check-item" data-id="step4">
+          <input type="checkbox" id="cb-step4" />
+          <label for="cb-step4">
+            <span class="check-tag tag-today">Today — Dec 22</span>
+            <span class="check-title">Mail Copy #2 via USPS Certified Mail (Return Receipt) to MRD Legal</span>
+            <span class="check-desc">Send to MRD's Legal Department in East Lansing (address in Section 3). Keep the white USPS receipt and green return-receipt card. Also upload/email a PDF copy via RentCafe/email today.</span>
+          </label>
+        </li>
+        <li class="check-item" data-id="step5">
+          <input type="checkbox" id="cb-step5" />
+          <label for="cb-step5">
+            <span class="check-tag tag-moveout">Move-Out — Dec 31</span>
+            <span class="check-title">Clean the unit &amp; record a full walkthrough video</span>
+            <span class="check-desc">Once empty and clean, film one continuous video of every room, closet, carpet, wall, bathroom, and appliance so they cannot invent damage charges.</span>
+          </label>
+        </li>
+        <li class="check-item" data-id="step6">
+          <input type="checkbox" id="cb-step6" />
+          <label for="cb-step6">
+            <span class="check-tag tag-moveout">Move-Out — Dec 31</span>
+            <span class="check-title">Turn in ALL keys + vehicle registration tag &amp; get a signed receipt</span>
+            <span class="check-desc">Lease Page 7 charges $25 if the rearview-mirror parking tag isn't returned. Get a signed, dated key-return receipt.</span>
+          </label>
+        </li>
+        <li class="check-item" data-id="step7">
+          <input type="checkbox" id="cb-step7" />
+          <label for="cb-step7">
+            <span class="check-tag tag-after">By Jan 4, 2027 (4-Day Rule)</span>
+            <span class="check-title">Re-confirm forwarding address in writing &amp; watch listings</span>
+            <span class="check-desc">Michigan law (MCL 554.611) requires written forwarding address within 4 days of move-out. In January, screenshot if Apt. 1711-09 is listed/re-rented.</span>
+          </label>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 2. CUSTOMIZE & PRINT LETTER -->
+    <section class="card" id="letter-card">
+      <div class="card-header">
+        <div>
+          <h2>2. Formal Notice &amp; Mutual Release Letter</h2>
+          <p class="card-sub">Fill in your details below — the letter updates live. Printing this page prints <strong>only the clean letter</strong>.</p>
+        </div>
+      </div>
+
+      <div class="letter-controls">
+        <div class="form-grid">
+          <div class="field">
+            <label for="inputDate">Letter Date</label>
+            <input type="text" id="inputDate" value="December 22, 2026" />
+          </div>
+          <div class="field">
+            <label for="inputPhone">Jessica's Phone</label>
+            <input type="tel" id="inputPhone" placeholder="(269) 555-0123" />
+          </div>
+          <div class="field">
+            <label for="inputEmail">Jessica's Email</label>
+            <input type="email" id="inputEmail" placeholder="jessica@email.com" />
+          </div>
+          <div class="field" style="grid-column: 1 / -1;">
+            <label for="inputAddress">Forwarding Address (Required Within 4 Days of Move-Out)</label>
+            <input type="text" id="inputAddress" placeholder="123 New Street, City, MI 49120" />
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="copyLetterBtn">Copy Full Letter</button>
+          <button type="button" class="btn btn-secondary" id="printLetterBtn">Print / Save Letter as PDF</button>
+        </div>
+      </div>
+
+      <div class="letter-paper" id="letterPreview" aria-live="polite"></div>
+    </section>
+
+    <!-- 3. WHERE TO SEND -->
+    <section class="card" id="delivery-card">
+      <div class="card-header">
+        <div>
+          <h2>3. Where &amp; How to Deliver (Lease Page 6)</h2>
+          <p class="card-sub">Email alone does <strong>not</strong> count as legal notice under this lease. Send to <strong>both</strong> locations below.</p>
+        </div>
+      </div>
+
+      <div class="addr-grid">
+        <div class="addr-box">
+          <div>
+            <h3>1. Local Leasing Office (Hand-Deliver)</h3>
+            <p class="addr-text" id="addrOffice">Griffin Estates Apartments – Leasing Office
+1721 Bond Street
+Niles, MI 49120</p>
+            <p class="addr-note">Required by Lease Page 6. Get a signed/dated "Received" copy.</p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" data-copy="addrOffice">Copy Office Address</button>
+        </div>
+
+        <div class="addr-box">
+          <div>
+            <h3>2. Corporate Legal Dept. (Certified Mail)</h3>
+            <p class="addr-text" id="addrLegal">Management Resources Development
+Attn: Legal Department
+321 Woodland Pass, Suite 100
+East Lansing, MI 48823</p>
+            <p class="addr-note">Send USPS Certified Mail, Return Receipt Requested. Keep receipts.</p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" data-copy="addrLegal">Copy Legal Address</button>
+        </div>
+      </div>
+
+      <div class="callout callout-info">
+        <strong>Bonus Step:</strong> Also email or upload a PDF copy through the <strong>RentCafe portal</strong> today so there is an immediate timestamped digital record before holiday mail slows down.
+      </div>
+    </section>
+
+    <!-- 4. DO'S AND DON'TS AT THE OFFICE -->
+    <section class="card" id="office-card">
+      <div class="card-header">
+        <div>
+          <h2>4. At the Leasing Office: Do's &amp; Don'ts</h2>
+          <p class="card-sub">Stay calm, brief, and let the written letter do the talking.</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="do-box">
+          <h3>DO</h3>
+          <ul>
+            <li>Keep it short: <em>"I'm dropping off formal written notice for Apt. 1711-09. A copy is also going to MRD Legal."</em></li>
+            <li>Get <strong>every agreement in writing and signed</strong> (Lease Page 6 says verbal promises don't count).</li>
+            <li>Keep copies of everything: signed receipt, USPS Certified Mail receipt, shower-wall video, and move-out video.</li>
+          </ul>
+        </div>
+        <div class="dont-box">
+          <h3>DON'T</h3>
+          <ul>
+            <li><strong>Don't argue or get baited</strong> into signing anything that says you agree to pay the $2,200 fee.</li>
+            <li><strong>Don't claim unverified mold</strong> if there's no visible proof—stick to the visible yellow nicotine/tar dripping walls &amp; smoke infiltration.</li>
+            <li><strong>Don't volunteer unlisted occupant details</strong>—Lease Page 1 only lists Jessica Marsh as an occupant.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LEGAL LEVERAGE & BACKUP HELP -->
+    <section class="card" id="leverage-card">
+      <div class="card-header">
+        <div>
+          <h2>5. Why This Letter Works &amp; Backup Help</h2>
+          <p class="card-sub">Tap any item below for a quick plain-English explanation.</p>
+        </div>
+      </div>
+
+      <details>
+        <summary>Why the $2,200 "Fee in Lieu of Acceleration" is legally weak</summary>
+        <p>Under Michigan's Truth in Renting Act (<strong>MCL 554.633(1)(i) &amp; (k)</strong>), a residential lease cannot impose an automatic rent-acceleration penalty unless it includes mandatory language stating the landlord must mitigate (minimize) damages and that a court can decide the actual amount owed. MRD's form lease leaves that out completely—and under <strong>MCL 554.636</strong>, trying to enforce a prohibited clause exposes MRD to statutory damages plus attorney fees.</p>
+      </details>
+
+      <details>
+        <summary>Why offering to let them keep the $299 deposit is smart</summary>
+        <p>The only refundable deposit in the lease is <strong>$299.00</strong> (the $350 pet fee and admin fee are non-refundable). Letting MRD keep $299 in exchange for a signed <strong>$0 balance Mutual Lease Termination</strong> gives corporate legal an easy way to close the file instead of fighting over illegal clauses in their form lease.</p>
+      </details>
+
+      <details>
+        <summary>What if MRD ignores the letter and bills $2,200 anyway?</summary>
+        <p>Do <strong>not</strong> panic or pay it automatically. Dispute it <strong>in writing within 30 days</strong> citing your MCL 554.633/554.636 notice and Michigan's duty to mitigate damages. If it goes to a third-party collector, send a written FDCPA debt validation &amp; dispute letter within 30 days, and contact Legal Aid below.</p>
+      </details>
+
+      <details>
+        <summary>Free / Local Michigan Contacts (Niles &amp; Berrien County)</summary>
+        <p>
+          <strong>Legal Aid of Western Michigan (Berrien County):</strong> (888) 783-8190<br />
+          <strong>Michigan Legal Help (Free Guides &amp; Forms):</strong> michiganlegalhelp.org<br />
+          <strong>Niles Charter Township Code Enforcement:</strong> (269) 684-0870 ext. 117 &middot; ordinance@nilestwpmi.gov (320 Bell Rd, Niles, MI 49120)
+        </p>
+      </details>
+
+      <div class="callout callout-warn">
+        <strong>Note:</strong> This guide is for general informational purposes and is not formal legal advice. If MRD threatens a lawsuit or refuses to release the $2,200 fee, contact Legal Aid of Western Michigan or a Michigan tenant attorney.
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Prepared for Jessica Marsh &middot; Griffin Estates Apartments, Apt. 1711-09 &middot; All data stays private on your device.
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const STORAGE_PREFIX = "jessica_lease_exit_v1_";
+
+      const inputDate = document.getElementById("inputDate");
+      const inputPhone = document.getElementById("inputPhone");
+      const inputEmail = document.getElementById("inputEmail");
+      const inputAddress = document.getElementById("inputAddress");
+      const letterPreview = document.getElementById("letterPreview");
+      const toast = document.getElementById("toast");
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => toast.classList.remove("show"), 2200);
+      }
+
+      function buildLetter() {
+        const dateVal = inputDate.value.trim() || "December 22, 2026";
+        const phoneVal = inputPhone.value.trim() || "[INSERT PHONE NUMBER]";
+        const emailVal = inputEmail.value.trim() || "[INSERT EMAIL ADDRESS]";
+        const addrVal = inputAddress.value.trim() || "[INSERT FORWARDING ADDRESS]";
+
+        return `${dateVal}
+
+VIA HAND DELIVERY, ELECTRONIC MAIL, AND USPS CERTIFIED MAIL (RETURN RECEIPT REQUESTED)
+
+Griffin Estates Apartments – Leasing Office
+1721 Bond Street
+Niles, MI 49120
+
+Management Resources Development
+Attn: Legal Department
+321 Woodland Pass, Suite 100
+East Lansing, MI 48823
+
+RE: FORMAL NOTICE OF SURRENDER EFFECTIVE DECEMBER 31, 2026; NOTICE OF BREACH OF STATUTORY COVENANT OF HABITABILITY (MCL 554.139) AND QUIET ENJOYMENT; STATUTORY 20-DAY NOTICE OF PROHIBITED LEASE PROVISIONS UNDER MICHIGAN TRUTH IN RENTING ACT (MCL 554.633 & MCL 554.636); MRE 408 SETTLEMENT OFFER
+Tenant: Jessica Marsh
+Premises: 1721 Bond Street, Apt. 1711-09, Niles, MI 49120
+Landlord: Niles Place Apartments, LLC / MRD Apartments, LLC
+Lease Term: April 1, 2026 – March 31, 2027 (Document ID: 1647102)
+
+To Whom It May Concern:
+
+Please take formal written notice pursuant to the "NOTICES" provision (Page 6) of my Lease Agreement that I am vacating and surrendering possession of Apartment 1711-09 on December 31, 2026.
+
+I. DOCUMENTED HABITABILITY, AIR-QUALITY, AND QUIET ENJOYMENT VIOLATIONS (MCL 554.139)
+
+Under Michigan's statutory covenant of habitability, MCL 554.139(1)(a)–(b), Landlord has a non-waivable statutory duty to keep the premises and all common areas fit for the use intended, in reasonable repair, and compliant with applicable state and local health and safety laws. Apartment 1711-09 is experiencing severe, ongoing environmental and indoor air-quality defects that have caused ongoing respiratory issues for my household and rendered the premises unfit for continued habitation:
+
+1. Unremediated Thirdhand Smoke / Nicotine & Tar Contamination: The interior walls of the apartment are heavily saturated with pre-existing tobacco smoke residue that was never properly remediated or sealed prior to my tenancy. Whenever the bathroom shower is operated, yellow-brown nicotine and tar residue actively leaches and drips down the bathroom walls. This hazardous condition has been documented with dated photographs and video.
+2. Chronic Secondhand Tobacco and Marijuana Smoke Infiltration: Heavy cigarette and marijuana smoke continuously infiltrates Apartment 1711-09 from adjacent units and shared building pathways, substantially interfering with the use, health, and quiet enjoyment of the premises—despite the Lease's express prohibition on smoking marijuana anywhere on the property (Page 6, "Michigan Medical Marijuana Act") and smoking in hallways and common areas (Page 6, "Tobacco Smoking").
+
+I am providing this written notice now and will surrender the apartment clean, vacant, and accessible on December 31, 2026, so that Landlord may immediately remediate the unit and fulfill its non-waivable statutory duty to mitigate damages under Michigan law.
+
+II. STATUTORY NOTICE OF PROHIBITED LEASE PROVISIONS (TRUTH IN RENTING ACT — MCL 554.633 & MCL 554.636)
+
+Pursuant to MCL 554.636, please take formal written notice that Landlord's standard form Lease Agreement contains multiple provisions prohibited by Michigan's Truth in Renting Act, MCL 554.631 et seq., including without limitation:
+
+1. Unlawful Acceleration Penalty / Waiver of Duty to Mitigate (Pages 5 & 6 — "FEE IN LIEU OF ACCELERATION"): The Lease imposes an automatic $2,200.00 lump-sum fee "in lieu of accelerated rent" upon early vacating, abandonment, or default. This clause violates MCL 554.633(1)(i) because it completely omits the mandatory statutory notice informing Tenant that Tenant may not be liable for the total amount due to Landlord's legal obligation to minimize damages and that either party may have a court determine the actual amount owed. It further violates MCL 554.633(1)(k) and Michigan contract law by imposing an unlawful flat penalty that attempts to bypass Landlord's non-waivable statutory duty to mitigate damages.
+2. Unlawful Exculpation of Statutory Duties (Pages 3, 4 & 7): Provisions purporting to release Landlord from liability for injury or property damage caused by Landlord's failure to perform duties imposed by law violate MCL 554.633(1)(e).
+3. Unlawful Self-Help Property Disposal (Page 5 — "ABANDONMENT"): Provision claiming Landlord may "dispose of Tenant's personal property in any way Landlord chooses" without liability violates MCL 554.633(1)(a) and MCL 600.2918.
+4. Unlawful Unilateral Modification (Pages 10 & 14 — "RULES AND REGULATIONS"): Provision claiming Landlord may unilaterally amend Rules and Regulations "in its sole discretion" while treating any violation as a Lease breach violates MCL 554.633(1)(m).
+
+Under MCL 554.636, Landlord has twenty (20) days from receipt of this written notice to cure these prohibited provisions. Should Landlord fail to cure or attempt to enforce the prohibited $2,200.00 "Fee in Lieu of Acceleration," Michigan law provides for actual or statutory damages ($250.00–$500.00 per violation) plus mandatory court costs and reasonable attorney fees.
+
+III. NOTICE OF DISPUTE — CREDIT REPORTING & COLLECTIONS (FCRA / FDCPA)
+
+Please be advised that any assessment of the $2,200.00 "Fee in Lieu of Acceleration" is hereby formally disputed as an unlawful penalty under MCL 554.633 and Michigan's duty to mitigate damages. Any referral of this disputed, unenforceable charge to a third-party collection agency or furnishing of adverse credit/tenant-screening data without lawful basis will be formally contested under the Fair Credit Reporting Act (15 U.S.C. § 1681s-2), the Fair Debt Collection Practices Act (15 U.S.C. § 1692e–f), and Michigan's Truth in Renting Act.
+
+IV. MRE 408 OFFER OF MUTUAL TERMINATION AND RELEASE
+
+Solely for purposes of compromise and settlement pursuant to Michigan Rule of Evidence 408, and without admission of liability by either party, I propose a clean, mutual resolution on the following terms:
+
+1. Mutual termination of the Lease Agreement effective December 31, 2026;
+2. Landlord retains my $299.00 security deposit in full and final satisfaction of all obligations under the Lease; and
+3. Landlord executes a written Mutual Lease Termination and Release confirming a $0.00 account balance, waiving all future rent, buyout fees, and the $2,200.00 Fee in Lieu of Acceleration, and confirming no collection referral or negative credit/rental reporting.
+
+In exchange, I will vacate Apartment 1711-09 on or before December 31, 2026, leave the unit in clean condition (excluding pre-existing smoke/tar wall contamination), return all keys and my vehicle registration tag, and execute a mutual release of all claims under MCL 554.139 and the Michigan Truth in Renting Act.
+
+Please respond in writing by 5:00 PM on Tuesday, December 29, 2026, with a signed Mutual Lease Termination and Release confirming these terms. All rights and remedies under Michigan and federal law are expressly reserved.
+
+FORWARDING ADDRESS NOTICE (MCL 554.611):
+My forwarding address for all written correspondence and any itemized statement under Michigan's Landlord-Tenant Relationships Act (MCL 554.609) is:
+${addrVal}
+
+Sincerely,
+
+
+
+____________________________________
+Jessica Marsh
+Phone: ${phoneVal}
+Email: ${emailVal}`;
+      }
+
+      function renderLetter() {
+        letterPreview.textContent = buildLetter();
+      }
+
+      // Restore saved inputs
+      [
+        ["date", inputDate],
+        ["phone", inputPhone],
+        ["email", inputEmail],
+        ["address", inputAddress]
+      ].forEach(([key, el]) => {
+        try {
+          const saved = localStorage.getItem(STORAGE_PREFIX + key);
+          if (saved !== null) el.value = saved;
+        } catch (_) {}
+        el.addEventListener("input", () => {
+          try {
+            localStorage.setItem(STORAGE_PREFIX + key, el.value);
+          } catch (_) {}
+          renderLetter();
+        });
+      });
+
+      renderLetter();
+
+      // Copy & Print buttons
+      async function copyText(text, label) {
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast(label);
+        } catch (_) {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          showToast(label);
+        }
+      }
+
+      document.getElementById("copyLetterBtn").addEventListener("click", () => {
+        copyText(buildLetter(), "Full letter copied to clipboard");
+      });
+
+      document.getElementById("printLetterBtn").addEventListener("click", () => {
+        window.print();
+      });
+
+      document.querySelectorAll("[data-copy]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const el = document.getElementById(btn.getAttribute("data-copy"));
+          if (el) copyText(el.textContent.trim(), "Address copied to clipboard");
+        });
+      });
+
+      // Interactive Checklist
+      const items = Array.from(document.querySelectorAll(".check-item"));
+      const progressFill = document.getElementById("progressFill");
+      const progressLabel = document.getElementById("progressLabel");
+
+      function updateProgress() {
+        let done = 0;
+        items.forEach((li) => {
+          const cb = li.querySelector("input[type='checkbox']");
+          if (cb.checked) {
+            li.classList.add("done");
+            done++;
+          } else {
+            li.classList.remove("done");
+          }
+        });
+        const pct = Math.round((done / items.length) * 100);
+        progressFill.style.width = pct + "%";
+        progressLabel.textContent = `${done} / ${items.length} done`;
+      }
+
+      items.forEach((li) => {
+        const id = li.getAttribute("data-id");
+        const cb = li.querySelector("input[type='checkbox']");
+        try {
+          cb.checked = localStorage.getItem(STORAGE_PREFIX + id) === "1";
+        } catch (_) {}
+
+        cb.addEventListener("change", () => {
+          try {
+            localStorage.setItem(STORAGE_PREFIX + id, cb.checked ? "1" : "0");
+          } catch (_) {}
+          updateProgress();
+        });
+
+        li.addEventListener("click", (e) => {
+          if (e.target.tagName !== "INPUT" && e.target.tagName !== "LABEL") {
+            cb.checked = !cb.checked;
+            cb.dispatchEvent(new Event("change"));
+          }
+        });
+      });
+
+      updateProgress();
+    })();
+  </script>
+</body>
+</html>
